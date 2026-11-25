@@ -157,7 +157,7 @@ function DashboardLayoutContent({ children }: DashboardLayoutProps) {
             variant='subtitle1'
             sx={{ fontWeight: 700, lineHeight: 1.2 }}
           >
-            ClinicCare
+            Monkey Clinic
           </Typography>
           <Typography variant='caption' color='text.secondary'>
             Internal Management
