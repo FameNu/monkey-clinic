@@ -10,7 +10,6 @@ SET LOCAL TIME ZONE 'Asia/Bangkok';
 -- bcrypt.DefaultCost hash of Password123! generated with golang.org/x/crypto/bcrypt.
 INSERT INTO users (id, created_at, updated_at, email, password_hash, prefix, full_name, phone, role, is_active)
 VALUES
-('10000000-0000-4000-8000-000000000001', now(), now(), 'admin@monkeyclinic.com', '$2a$10$mugWA9EV2k1gZEWKytH7benzr6J74qkPJdX3jM.zziKnPmcs6hAXK', 'คุณ', 'กานดา ผู้ดูแลคลินิก', '081-200-1001', 'admin', true),
 ('10000000-0000-4000-8000-000000000002', now(), now(), 'reception@monkeyclinic.com', '$2a$10$mugWA9EV2k1gZEWKytH7benzr6J74qkPJdX3jM.zziKnPmcs6hAXK', 'คุณ', 'สมหญิง ต้อนรับดี', '081-200-1002', 'receptionist', true),
 ('10000000-0000-4000-8000-000000000003', now(), now(), 'reception2@monkeyclinic.com', '$2a$10$mugWA9EV2k1gZEWKytH7benzr6J74qkPJdX3jM.zziKnPmcs6hAXK', 'คุณ', 'ปรียา ใจบริการ', '081-200-1003', 'receptionist', false),
 ('10000000-0000-4000-8000-000000000004', now(), now(), 'dr.somchai@monkeyclinic.com', '$2a$10$mugWA9EV2k1gZEWKytH7benzr6J74qkPJdX3jM.zziKnPmcs6hAXK', 'นพ.', 'สมชาย ใจดี', '081-200-1004', 'doctor', true),
