@@ -115,6 +115,7 @@ func bootstrapProdAdmin(db *gorm.DB) error {
 		FullName:     fullName,
 		Role:         "admin",
 		IsActive:     true,
+		Phone:				"000-000-0000",
 	}
 
 	if err := db.Create(&admin).Error; err != nil {
